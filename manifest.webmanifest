@@ -1,0 +1,17 @@
+{
+  "name": "Vocab — flashcards du soir",
+  "short_name": "Vocab",
+  "description": "Révise le vocabulaire anglais de tes lectures, le soir avant de dormir.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#15131c",
+  "theme_color": "#15131c",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
